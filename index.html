@@ -4,145 +4,278 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tyler J. Skluzacek, Ph.D.</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../static/css/styles.css">
-    <style>
-        /* Ensure consistent section width */
-        .container {
-            max-width: 800px;
-            margin: 0 auto; /* Center the sections */
-        }
-
-        /* Center the CV button */
-        .cv-download {
-            display: flex;
-            justify-content: center; /* Center horizontally */
-            margin-top: 20px; /* Optional: Adds spacing above the button */
-        }
-    </style>
+    <meta name="description" content="Tyler J. Skluzacek, Ph.D. — computer scientist working on distributed systems and high-performance computing. Distributed Compute Technical Lead at DRW; formerly a Staff Research Scientist at Oak Ridge National Laboratory.">
+    <link rel="stylesheet" href="static/css/styles.css">
 </head>
 <body>
 
-    <div class="container py-5">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-        <!-- Introduction Section -->
-        <section id="introduction" class="text-center mb-5">
-            <img src="../static/images/abcde.jpeg" alt="Dr. Tyler Skluzacek" class="img-fluid rounded-circle" style="max-width: 200px;">
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Sections">
+            <a class="site-nav__name" href="#top">Tyler J. Skluzacek</a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#interests">Interests</a></li>
+                <li><a href="#teaching">Teaching</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#contact">CV</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="container">
+
+        <!-- Hero -->
+        <section id="top" class="hero">
+            <img src="static/images/abcde.jpeg" alt="Portrait of Tyler J. Skluzacek" class="hero__photo" width="800" height="800">
             <h1>Tyler J. Skluzacek, Ph.D.</h1>
-    
-            <!-- Social Media Icons -->
-            <div class="social-icons">
-                <a href="https://scholar.google.com/citations?user=S2g6hQYAAAAJ&hl=en&oi=ao" target="_blank"><img src="../static/images/scholar-logo.png" alt="Google Scholar"></a>
-                <a href="https://www.linkedin.com/in/tskluzacek/" target="_blank"><img src="../static/images/linkedin_icon.png" alt="LinkedIn"></a>
+            <p class="hero__subtitle">Distributed Systems · High-Performance Computing · Engineering Leadership</p>
+            <div class="hero__links">
+                <a class="icon-link" href="https://scholar.google.com/citations?user=S2g6hQYAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer">
+                    <img src="static/images/scholar-logo.png" alt="" width="24" height="24">Google Scholar
+                </a>
+                <a class="icon-link" href="https://www.linkedin.com/in/tskluzacek/" target="_blank" rel="noopener noreferrer">
+                    <img src="static/images/linkedin_icon.png" alt="" width="24" height="24">LinkedIn
+                </a>
+                <a class="btn" href="static/cv/tyler_skluzacek_cv.pdf" download="tyler_skluzacek_cv.pdf">Download CV (PDF)</a>
             </div>
-    
-            <br>
-    
-            <div style="text-align: left; margin: 0 auto;">
-              <p class="intro-text">
-                I am currently the Distributed Compute Technical Lead at DRW.
-                Previously, I was a Staff Research Scientist in the
-                <a href="https://www.ornl.gov/group/workflows-and-ecosystem-services">Workflow and Ecosystem Services (WES) group</a>
-                at the National Center for Computational Sciences (NCCS) at Oak Ridge National Laboratory (ORNL), where I led the Secure Scientific Service Mesh (S3M) project, led the <a href="https://science.osti.gov/grants/Lab-Announcements/-/media/grants/pdf/lab-announcements/2025/LAB-25-3555.pdf" target="_blank" rel="noopener noreferrer">American Science Cloud</a> Interfaces Team within ORNL, and represented ORNL on the DOE Integrated Research Infrastructure (IRI) Technical Interfaces Subcommittee. My work explored how data science and distributed computing can help scientists automate research and make new discoveries on our nation's largest supercomputers. Some questions I explored recently were:
-              </p>
-
-              <ul style="list-style-type: disc; list-style-position: inside; padding-left: 20px; line-height: 1.6;">
-                <li>How can we rethink human interaction with supercomputers—moving beyond the command line toward automated, secure, and intelligent interfaces?</li>
-                <li>What trade-offs emerge when orchestrating agentic workflows that span supercomputers, microscopes, and analysis clusters?</li>
-                <li>How might we make scientific repositories self-organizing and searchable without labor-intensive curation?</li>
-                <li>And what artificial-intelligence techniques can transform raw data into richly indexed, discoverable knowledge?</li>
-              </ul>
-
-              <p class="intro-text">
-                I am also an Adjunct Professor in the
-                <a href="https://masters.cs.uchicago.edu/">Masters Program in Computer Science (MPCS)</a>
-                and the
-                <a href="https://professional.uchicago.edu/find-your-fit/masters/master-science-analytics">MS in Applied Data Science (MS-ADS)</a>
-                at the University of Chicago, where I teach Distributed Systems and Python Programming; and I taught Advanced Data Visualization, Databases, and Machine Learning in the Computing and Data Analytics Department at
-                <a href="https://www.trnty.edu/">Trinity Christian College</a> in Palos Heights, IL (closed in 2026).
-              </p>
-
-              <p class="intro-text">
-                I stay actively involved in the computing community. I was recently the Publicity Chair for HPDC ’25 and the Posters Chair for eScience ’25, and have previously served on program committees for SC, HPDC, IPDPS, ICPP, and SciPy. I co-led curriculum development for the <a href="https://datascience.uchicago.edu/news/data4all-expands-its-impact/" target="_blank" rel="noopener noreferrer">Data4All Bridge Workshop</a> for South-Chicago high-school students. I am the original founder of the <a href="https://www.wired.com/story/how-a-vibrating-smartwatch-could-be-used-to-stop-nightmares/" target="_blank" rel="noopener noreferrer">NightWare</a> (previously <em>myBivy</em>) application for monitoring and treating nightmares in patients with PTSD.
-              </p>
-
-              <p class="intro-text">
-  I am also a proud graduate of Macalester College!<img src="static/images/mac.png" alt="Macalester College logo" style="display:inline; height:1em; vertical-align:middle; margin-left:0.3em;">
-
-</p>
-            </div>
-    
         </section>
 
-        <!-- CV Download Link -->
-        <div class="cv-download">
-            <a href="static/cv/tyler_skluzacek_cv.pdf" download="tyler_skluzacek_cv.pdf" class="btn btn-primary">Download CV</a>
-        </div>
-    </div>
+        <!-- About -->
+        <section id="about">
+            <h2>About</h2>
+            <p>
+                I build distributed computing systems: the schedulers, orchestrators, and services that sit between people and massive
+                pools of compute. I am currently the Distributed Compute Technical Lead at <a href="https://drw.com/" target="_blank" rel="noopener noreferrer">DRW</a> in Chicago.
+            </p>
+            <p>
+                I came to industry from research. At <a href="https://www.ornl.gov/" target="_blank" rel="noopener noreferrer">Oak Ridge National Laboratory</a>,
+                and before that during my Ph.D. at the University of Chicago, I worked on helping scientists automate their work on the
+                nation's largest supercomputers.
+            </p>
+            <p>
+                I also teach at the University of Chicago and stay active in the research community. Long before any of this, I founded
+                <a href="https://www.wired.com/story/how-a-vibrating-smartwatch-could-be-used-to-stop-nightmares/" target="_blank" rel="noopener noreferrer">NightWare</a>,
+                a smartwatch app that detects nightmares in people with PTSD and gently interrupts them with vibrations; it later
+                became an FDA-cleared digital therapeutic.
+            </p>
+        </section>
 
-    <!-- Recent News Section -->
-    <div class="container mt-4">
-        <section id="news">
-            <h2 class="mb-4">Recent News</h2>
-            <div class="row">
+        <!-- Experience -->
+        <section id="experience">
+            <h2>Selected Experience</h2>
 
-                <div class="col-md-3">
-                    <img src="../static/images/sc25.png" alt="News Title 3" class="img-fluid">
-                    <h3>BoF: CSx4HPC at SC '25</h3>
-                    <p>(Nov. 2025) I was excited to present 
-                        <a href="https://sc25.supercomputing.org/proceedings/bof/bof_pages/bof202.html">
-                          "Globus Compute: a Data Management Perspective"
-                        </a> 
-                        at the Computational Storage for High-Performance Computing (CSx4HPC) Birds-of-a-Feather session+panel at SC25.
-                      </p>
-                </div>
-                <div class="col-md-3">
-                    <img src="../static/images/ornl-logo.png" alt="ORNL AmSC leadership" class="img-fluid">
-                    <h3>American Science Cloud Interfaces Lead at ORNL</h3>
-                    <p>(Oct. 2025) I am excited that I will be the U.S. Department Energy American Science Cloud Interfaces team lead within ORNL. </p>
-                </div>
-                <div class="col-md-3">
-                    <img src="../static/images/iit.png" alt="News Title 3" class="img-fluid">
-                    <h3>Invited talk at Illinois Tech</h3>
-                    <p>(Sep. 2025) I presented "Automating Discovery on Supercomputers: From Secure Workflows to AI Agents" at Illinois Tech on Sept. 30th.</p>
-                </div>
-                <div class="col-md-3">
-                    <img src="../static/images/pearc24logo.png" alt="HPDC Chair" class="img-fluid">
-                    <h3>PEARC '25 Best Paper Award</h3>
-                    <p>(Jul. 2025) My team's paper "Secure API-Driven Research Automation to Accelerate Scientific Discovery" won "Best Short Systems Paper" at <a href="https://pearc.acm.org/pearc25/">PEARC 2025!</a></p>
-                </div>
-            </div>
-    
-            <br>
-    
-            <!-- Older News Items -->
-            <div class="older-news">
-                <h3>Other News</h3>
+            <article class="entry">
+                <header class="entry__header">
+                    <h3>DRW</h3>
+                    <span class="entry__dates">Jun. 2026 – present</span>
+                </header>
+                <p class="entry__role">Distributed Compute Technical Lead · Chicago, IL</p>
                 <ul>
-                    <li> [Nov. 2025] I gave two invited talks at Trinity Christian College about (1) Natural Language Processing and (2) Test-Driven Development. 
-                    <li> [Jun. 2025] I served as the Publicity Chair of HPDC 2025. </li>
-                    <li> [May 2025] I am happy to announce that I've been promoted to Staff Scientist at ORNL. 
-                    <li> [Apr. 2025] I presented "The Secure Scientific Service Mesh (S3M)" at Confab 2025 in San Francisco. </li>
-                    <li> [Mar. 2025] A paper co-authored by Brian Etz, others, and me "Enabling Seamless Transitions from Experimental to Production HPC for Interactive Workflows" accepted to Workshop on Interactive and Urgent High-Performance Computing.
-                    <li> [Mar. 2025] I am teaching Distributed Systems in the MPCS program at UChicago! </li>
-                    <li> [Jan. 2025] I am thrilled to announce that I've been appointed to the Adjunct Faculty of the MPCS and MS-ADS Master's programs at UChicago. </li>
-                    <li> [Dec. 2024] I taught "Advanced Data Visualization" for the Computing and Data Analytics Department at Trinity Christian College.</li>
-                    <li> [Nov. 2024] Takuya Kurihana presented our team's paper "Scalable Multi-Facility Workflows for Artificial Intelligence Applications in Climate Research" at XLOOP24 in Atlanta, GA.
-                    <li>[Aug. 2024] I presented my poster entitled "Enabling Distributed Research Orchestration Capabilities at ORNL" at the invitation-only Monterrey 
-                    <li>[Sep. 2024] I served as the Publicity Chair of eScience 2024.</li>
-                    <li>[Aug. 2024] I had the opportunity to present a poster on cross-facility workflows orchestration at the invitation-only 2024 Monterey Data Conference.</li>
-                    <li>[Jul. 2024] My team's paper "Towards Cross-Facility Workflows Orchestration through Distributed Automation" presented at <a href="https://pearc.acm.org/pearc24/">PEARC 2024!</a></li>
-                    <li>[May 2024] I presented "Enhancing research orchestration capabilities at ORNL" at GlobusWorld 2024.</li>
-                    <li>[Jan. 2024] I taught "Machine Learning for Data Mining" at Trinity Christian College.</li>
-                    <li>[Nov. 2023] I am co-PI on $300k grant to study distributed multi-workflow orchestration. Awarded by Oak Ridge National Lab.</li>
-                    <li>[Oct. 2023] I traveled to Limassol, Cyprus to present my team's paper: "Can Automated Metadata Extraction Make Scientific Data More Navigable?"</li>
-                    <li>[Oct. 2023] I presented at ParslFest 2023.</li>
+                    <li>Lead application-layer architecture and technical direction for DRW's distributed computing ecosystem.</li>
+                    <li>Design scheduling, orchestration, workflow execution, and API services for high-throughput workloads, and coordinate data center acceptance testing.</li>
+                    <li>Work with trading desks to understand their computational needs, design and build systems that meet them, and tune the performance of their existing applications.</li>
+                    <li>Work with executive leadership to shape distributed compute strategy across world-class computing infrastructure, with a particular focus on AI inference and training infrastructure.</li>
                 </ul>
+            </article>
+
+            <article class="entry">
+                <header class="entry__header">
+                    <h3>Oak Ridge National Laboratory</h3>
+                    <span class="entry__dates">Jun. 2022 – 2026</span>
+                </header>
+                <p class="entry__role">Staff Research Scientist (2025–2026); Associate Research Scientist (2022–2025) · Workflow and Ecosystem Services group, NCCS</p>
+                <ul>
+                    <li>Led the Secure Scientific Service Mesh (S3M) project, building secure, programmatic APIs so scientists and automated workflows can use HPC resources without manually slogging through SSH in a terminal.</li>
+                    <li>Led ORNL's <a href="https://science.osti.gov/grants/Lab-Announcements/-/media/grants/pdf/lab-announcements/2025/LAB-25-3555.pdf" target="_blank" rel="noopener noreferrer">American Science Cloud</a> Interfaces subteam and represented ORNL on the DOE IRI Technical Interfaces Subcommittee.</li>
+                    <li>Led research and engineering for Zambeze, a decentralized system for orchestrating machine-learning workflows across heterogeneous compute resources; co-PI on a $300k ORNL award for multi-workflow orchestration.</li>
+                    <li>Co-authored "Secure API-Driven Research Automation to Accelerate Scientific Discovery," Best Short Systems Paper at PEARC '25.</li>
+                </ul>
+            </article>
+
+            <article class="entry">
+                <header class="entry__header">
+                    <h3>University of Chicago · Globus Labs</h3>
+                    <span class="entry__dates">2016 – 2022</span>
+                </header>
+                <p class="entry__role">Ph.D. Research Assistant, Distributed Computing</p>
+                <ul>
+                    <li>Designed and led a serverless system for bulk metadata extraction over large research repositories, scaling to more than 8,000 concurrent workers across HPC and edge resources (HPDC '21).</li>
+                    <li>Developed container scheduling and remote-execution pipelines in funcX, the federated function-as-a-service platform now known as Globus Compute (HPDC '20).</li>
+                    <li>Mentored 14 undergraduate and high-school students in data science and computing systems.</li>
+                </ul>
+            </article>
+
+            <article class="entry">
+                <header class="entry__header">
+                    <h3>NightWare</h3>
+                    <span class="entry__dates">2015 – 2020</span>
+                </header>
+                <p class="entry__role">Founder</p>
+                <ul>
+                    <li>Founded and built the original wearable application (<em>myBivy</em>) that uses statistical learning to detect and interrupt nightmares in people with PTSD; NightWare went on to become an FDA-cleared digital therapeutic.</li>
+                    <li>Built the feature library and automated model-training pipeline used to tune hundreds of time-series models.</li>
+                </ul>
+            </article>
+
+            <h3 class="subhead">Education</h3>
+            <ul class="plain-list">
+                <li><strong>Ph.D., Computer Science</strong>, University of Chicago, 2022 — <em>Automated metadata extraction can make data swamps more navigable</em></li>
+                <li><strong>M.S., Computer Science</strong>, University of Chicago, 2018</li>
+                <li>
+                    <strong>B.A., Applied Mathematics and Statistics</strong>, Macalester College,
+                    <span class="nowrap">2016<img src="static/images/mac.png" alt="Macalester College logo" class="inline-logo" width="58" height="56"></span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Interests -->
+        <section id="interests">
+            <h2>Research &amp; Technical Interests</h2>
+            <dl class="interests">
+                <div>
+                    <dt>Distributed computing</dt>
+                    <dd>Scheduling, orchestration, and execution services that span many machines, sites, and administrative domains.</dd>
+                </div>
+                <div>
+                    <dt>HPC and scheduling</dt>
+                    <dd>Getting the most out of scarce, heterogeneous hardware without making it painful to use.</dd>
+                </div>
+                <div>
+                    <dt>AI infrastructure</dt>
+                    <dd>Capacity planning, accelerator-aware placement, and the platforms underneath large-scale AI workloads.</dd>
+                </div>
+                <div>
+                    <dt>Scientific workflows and research automation</dt>
+                    <dd>Secure APIs, cross-facility workflows, and metadata systems that make data and compute easier to find and use.</dd>
+                </div>
+            </dl>
+
+            <h3 class="subhead">Questions I keep coming back to</h3>
+            <ul class="questions">
+                <li>How should a scheduler reason about a mix of CPUs, GPUs, and other accelerators when workloads, priorities, and hardware change faster than any static policy can keep up?</li>
+                <li>What does good orchestration look like when compute is spread across geographically separated sites, and when should work move to the data rather than the data to the work?</li>
+                <li>Where is the right balance between raw performance, keeping expensive hardware busy, and keeping a system pleasant for the people who depend on it?</li>
+                <li>Can we move beyond the command line toward interfaces, including AI agents, that make large-scale computing accessible to researchers and engineers without hiding what is actually happening?</li>
+            </ul>
+        </section>
+
+        <!-- Teaching & Community -->
+        <section id="teaching">
+            <h2>Teaching &amp; Community</h2>
+
+            <h3 class="subhead">Teaching</h3>
+            <ul class="plain-list">
+                <li><strong>University of Chicago</strong> (2025 – present) — Adjunct Professor, Masters Program in Computer Science and MS in Applied Data Science. I teach Distributed Systems and Python Programming.</li>
+                <li><strong>Trinity Christian College</strong> (2024 – 2025; the college closed in 2026) — taught Machine Learning for Data Mining, Advanced Data Visualization, and Databases in the Computing and Data Analytics Department.</li>
+                <li><strong>University of Chicago</strong> (during Ph.D.) — lecturer for an undergraduate systems programming course in C; teaching assistant for Cloud Computing and Distributed Systems.</li>
+            </ul>
+
+            <h3 class="subhead">Service and outreach</h3>
+            <ul class="plain-list">
+                <li>Publicity Chair, HPDC '25; Posters Chair, eScience '25; Publicity Chair, eScience '24.</li>
+                <li>Program committees for SC, HPDC, IPDPS, ICPP, and SciPy.</li>
+                <li>Co-led curriculum development for the <a href="https://datascience.uchicago.edu/news/data4all-expands-its-impact/" target="_blank" rel="noopener noreferrer">Data4All Bridge Workshop</a> for South Side Chicago high-school students.</li>
+            </ul>
+        </section>
+
+        <!-- News -->
+        <section id="news">
+            <h2>News</h2>
+
+            <h3 class="subhead">Selected highlights</h3>
+            <div class="highlights">
+                <article class="highlight">
+                    <img src="static/images/uchicago-logo.png" alt="University of Chicago logo" width="432" height="432" loading="lazy">
+                    <h4>Teaching Distributed Systems</h4>
+                    <p><time datetime="2026-11">Nov. 2026</time> I will teach Distributed Systems at the University of Chicago in Winter and Spring 2027.</p>
+                </article>
+                <article class="highlight">
+                    <img src="static/images/drw.svg" alt="DRW logo" width="600" height="600" loading="lazy">
+                    <h4>Joined DRW</h4>
+                    <p><time datetime="2026-06">Jun. 2026</time> Joined DRW in Chicago as Distributed Compute Technical Lead, after four years at Oak Ridge National Laboratory.</p>
+                </article>
+                <article class="highlight">
+                    <img src="static/images/sc25.png" alt="SC25 conference logo" width="432" height="432" loading="lazy">
+                    <h4>BoF: CSx4HPC at SC '25</h4>
+                    <p><time datetime="2025-11">Nov. 2025</time> Presented
+                        <a href="https://sc25.supercomputing.org/proceedings/bof/bof_pages/bof202.html" target="_blank" rel="noopener noreferrer">"Globus Compute: a Data Management Perspective"</a>
+                        at the Computational Storage for HPC Birds-of-a-Feather session and panel.</p>
+                </article>
+                <article class="highlight">
+                    <img src="static/images/pearc24logo.png" alt="PEARC conference logo" width="990" height="993" loading="lazy">
+                    <h4>PEARC '25 Best Paper Award</h4>
+                    <p><time datetime="2025-07">Jul. 2025</time> My team's paper "Secure API-Driven Research Automation to Accelerate Scientific Discovery" won Best Short Systems Paper at
+                        <a href="https://pearc.acm.org/pearc25/" target="_blank" rel="noopener noreferrer">PEARC 2025</a>.</p>
+                </article>
+            </div>
+
+            <h3 class="subhead">2026</h3>
+            <ul class="news-list">
+                <li><time datetime="2026-11">Nov. 2026</time> I will teach Distributed Systems at the University of Chicago in Winter and Spring 2027.</li>
+                <li><time datetime="2026-06">Jun. 2026</time> I joined DRW in Chicago as Distributed Compute Technical Lead, after four years at Oak Ridge National Laboratory.</li>
+            </ul>
+
+            <h3 class="subhead">2025</h3>
+            <ul class="news-list">
+                <li><time datetime="2025-11">Nov. 2025</time> I presented "Globus Compute: a Data Management Perspective" at the CSx4HPC Birds-of-a-Feather session at SC '25.</li>
+                <li><time datetime="2025-11">Nov. 2025</time> I gave two invited talks at Trinity Christian College, on (1) Natural Language Processing and (2) Test-Driven Development.</li>
+                <li><time datetime="2025-10">Oct. 2025</time> I became the American Science Cloud Interfaces subteam lead within ORNL.</li>
+                <li><time datetime="2025-09">Sep. 2025</time> I gave an invited talk at Illinois Tech: "Automating Discovery on Supercomputers: From Secure Workflows to AI Agents."</li>
+                <li><time datetime="2025-07">Jul. 2025</time> My team's paper "Secure API-Driven Research Automation to Accelerate Scientific Discovery" won Best Short Systems Paper at PEARC 2025.</li>
+                <li><time datetime="2025-06">Jun. 2025</time> I served as the Publicity Chair of HPDC 2025.</li>
+                <li><time datetime="2025-05">May 2025</time> I was promoted to Staff Scientist at ORNL.</li>
+                <li><time datetime="2025-04">Apr. 2025</time> I presented "The Secure Scientific Service Mesh (S3M)" at Confab 2025 in San Francisco.</li>
+                <li><time datetime="2025-03">Mar. 2025</time> A paper co-authored by Brian Etz, others, and me, "Enabling Seamless Transitions from Experimental to Production HPC for Interactive Workflows," was accepted to the Workshop on Interactive and Urgent High-Performance Computing.</li>
+                <li><time datetime="2025-03">Mar. 2025</time> I began teaching Distributed Systems in the MPCS program at UChicago.</li>
+                <li><time datetime="2025-01">Jan. 2025</time> I was appointed to the Adjunct Faculty of the MPCS and MS-ADS master's programs at UChicago.</li>
+            </ul>
+
+            <details class="news-archive">
+                <summary>Earlier news (2023–2024)</summary>
+
+                <h3 class="subhead">2024</h3>
+                <ul class="news-list">
+                    <li><time datetime="2024-12">Dec. 2024</time> I taught "Advanced Data Visualization" for the Computing and Data Analytics Department at Trinity Christian College.</li>
+                    <li><time datetime="2024-11">Nov. 2024</time> Takuya Kurihana presented our team's paper "Scalable Multi-Facility Workflows for Artificial Intelligence Applications in Climate Research" at XLOOP24 in Atlanta, GA.</li>
+                    <li><time datetime="2024-09">Sep. 2024</time> I served as the Publicity Chair of eScience 2024.</li>
+                    <li><time datetime="2024-08">Aug. 2024</time> I presented my poster "Enabling Distributed Research Orchestration Capabilities at ORNL," on cross-facility workflow orchestration, at the invitation-only 2024 Monterey Data Conference.</li>
+                    <li><time datetime="2024-07">Jul. 2024</time> My team's paper "Towards Cross-Facility Workflows Orchestration through Distributed Automation" was presented at <a href="https://pearc.acm.org/pearc24/" target="_blank" rel="noopener noreferrer">PEARC 2024</a>.</li>
+                    <li><time datetime="2024-05">May 2024</time> I presented "Enhancing research orchestration capabilities at ORNL" at GlobusWorld 2024.</li>
+                    <li><time datetime="2024-01">Jan. 2024</time> I taught "Machine Learning for Data Mining" at Trinity Christian College.</li>
+                </ul>
+
+                <h3 class="subhead">2023</h3>
+                <ul class="news-list">
+                    <li><time datetime="2023-11">Nov. 2023</time> I am co-PI on a $300k grant to study distributed multi-workflow orchestration, awarded by Oak Ridge National Laboratory.</li>
+                    <li><time datetime="2023-10">Oct. 2023</time> I traveled to Limassol, Cyprus to present my team's paper "Can Automated Metadata Extraction Make Scientific Data More Navigable?"</li>
+                    <li><time datetime="2023-10">Oct. 2023</time> I presented at ParslFest 2023.</li>
+                </ul>
+            </details>
+        </section>
+
+        <!-- CV / Contact -->
+        <section id="contact">
+            <h2>CV &amp; Contact</h2>
+            <p>My CV has a full list of publications, talks, and appointments. You can also find my publications on Google Scholar, or reach me on LinkedIn.</p>
+            <div class="hero__links hero__links--left">
+                <a class="btn" href="static/cv/tyler_skluzacek_cv.pdf" download="tyler_skluzacek_cv.pdf">Download CV (PDF)</a>
+                <a class="icon-link" href="https://scholar.google.com/citations?user=S2g6hQYAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer">
+                    <img src="static/images/scholar-logo.png" alt="" width="24" height="24">Google Scholar
+                </a>
+                <a class="icon-link" href="https://www.linkedin.com/in/tskluzacek/" target="_blank" rel="noopener noreferrer">
+                    <img src="static/images/linkedin_icon.png" alt="" width="24" height="24">LinkedIn
+                </a>
             </div>
         </section>
-    </div>
 
-    <script src="js/script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; Tyler J. Skluzacek</p>
+    </footer>
+
 </body>
 </html>
