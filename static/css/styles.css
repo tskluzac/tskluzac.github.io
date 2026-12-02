@@ -177,8 +177,14 @@ section > h2 + .subhead {
     font-size: 2.25rem;
 }
 
+.hero__role {
+    margin: 0.5rem 0 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
 .hero__subtitle {
-    margin: 0.5rem 0 1.5rem;
+    margin: 0.35rem 0 1.5rem;
     color: var(--muted);
     font-size: 1.05rem;
 }
@@ -321,23 +327,38 @@ section > h2 + .subhead {
 /* ---------- News ---------- */
 .highlights {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.25rem;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.highlight {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
 }
 
 .highlight img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 1 / 1;
+    flex: 0 0 64px;
+    width: 64px;
+    height: 64px;
     object-fit: contain;
     background: #fff;
     border: 1px solid var(--border);
     border-radius: 4px;
+    padding: 4px;
+}
+
+.highlight__body {
+    min-width: 0;
 }
 
 .highlight h4 {
     font-size: 1rem;
-    margin: 0.6rem 0 0.3rem;
+    margin: 0 0 0.3rem;
 }
 
 .highlight p {
@@ -438,6 +459,6 @@ section > h2 + .subhead {
     }
 
     .highlights {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 }
